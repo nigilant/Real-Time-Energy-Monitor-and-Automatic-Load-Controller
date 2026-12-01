@@ -1,0 +1,39 @@
+# Secrets & Local Credentials (NEVER commit)
+**/secrets.h
+secrets.h
+.env
+.env.*
+
+# Arduino IDE / CLI build outputs & temporary files
+build/
+.arduinoIDE/
+*.elf
+*.bin
+*.hex
+*.eep
+*.map
+*.o
+*.d
+*.a
+*.lst
+*.sym
+*.lss
+*.tmp
+
+# PlatformIO (if used later)
+.pio/
+.vscode/
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~

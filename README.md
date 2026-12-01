@@ -199,5 +199,3 @@ Credentials are kept out of version control using `secrets.h`.
 | **Rohit Anish P** | Software integration, FSM controller, and Blynk IoT setup |
 | **Nigilan T** | Hardware connections, sensor integration, and testing |
 | **Hariprithwin V S** | Component sourcing, circuit planning, and project documentation |
-#   R e a l - T i m e - E n e r g y - M o n i t o r - a n d - A u t o m a t i c - L o a d - C o n t r o l l e r  
- 

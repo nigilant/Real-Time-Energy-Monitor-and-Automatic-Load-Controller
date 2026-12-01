@@ -1,0 +1,21 @@
+# Auto-detect text files and normalize line endings to LF in the repo
+* text=auto eol=lf
+
+# Arduino / C / C++ sources
+*.ino text diff=cpp
+*.h text diff=cpp
+*.cpp text diff=cpp
+*.c text diff=cpp
+
+# Markdown & config
+*.md text
+.gitignore text
+.gitattributes text
+
+# Binary documents
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
